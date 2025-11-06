@@ -49,6 +49,21 @@ from typing import Set, List, Optional, Callable, Union
 
 logger = logging.getLogger("schedule")
 
+# Import distributed scheduling components
+from .distributed import Node, Task, Coordinator, DistributedScheduler
+
+# Import hybrid scheduling components
+from .hybrid import TimeWindow, EventTrigger, RuleEngine, HybridScheduler
+
+# Import task lifecycle components
+from .lifecycle import TaskState, TaskStateMachine, TaskSnapshot, AnomalyDetector, ManagedTask, TaskLifecycleManager
+
+# Import timezone and calendar components
+from .timezone_calendar import CalendarSystem, HolidayLayer, Holiday, HolidaySystem, CalendarConverter, TimezoneManager, ComplexScheduler
+
+# Import workflow components
+from .workflow import NodeType, Node, Workflow, WorkflowEngine
+
 
 class ScheduleError(Exception):
     """Base schedule exception"""
